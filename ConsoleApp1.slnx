@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Gateway/">
+    <Project Path="APIGateway/APIGateway.csproj" Id="6580e6f9-532d-48d7-a357-63f98a5dbace" />
+  </Folder>
+  <Folder Name="/Services/">
+    <Project Path="Orders.API/Orders.API.csproj" Id="bb48a2d0-ef0b-4529-bc84-076dfa9fc7e5" />
+    <Project Path="Products.API/Products.API.csproj" Id="a3e62be9-0abb-4234-b4b2-f0e7a458cfd0" />
+  </Folder>
+  <Project Path="EventHandlers.Functions/EventHandlers.Functions.csproj" />
+  <Project Path="Shared/Shared.csproj" />
+</Solution>

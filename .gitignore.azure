@@ -1,0 +1,30 @@
+# ========================================
+# Azure Service Bus Event System
+# ========================================
+
+# Azure deployment connection details (contains sensitive info)
+.azure-deployment.json
+
+# Function local settings (contains connection strings)
+**/local.settings.json
+EventHandlers.Functions/local.settings.json
+
+# Local appsettings with secrets
+appsettings.Local.json
+appsettings.*.Local.json
+
+# Azure Functions artifacts
+__blobstorage__/
+__queues__/
+__azurite_db*__.json
+
+# User secrets
+**/secrets.json
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Azure Functions Core Tools
+.vscode/tasks.json
